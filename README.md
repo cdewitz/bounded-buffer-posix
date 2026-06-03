@@ -14,6 +14,7 @@ Two implementations of the classic bounded buffer problem in C using POSIX threa
 ## Compilation
 
 gcc -std=c99 -pthread -Wall -o semaphore bounded_buf_semaphore.c
+
 gcc -std=c99 -pthread -Wall -o mutex bounded_buf_Q1.c
 
 ## Usage
